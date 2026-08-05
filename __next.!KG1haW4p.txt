@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:I[79520,["/_next/static/chunks/3xr4asq3uzmj6.js","/_next/static/chunks/0q62ahxjwy7ca.js"],""]
+4:I[30824,["/_next/static/chunks/3xr4asq3uzmj6.js","/_next/static/chunks/0q62ahxjwy7ca.js"],"Providers"]
+5:I[7670,["/_next/static/chunks/3xr4asq3uzmj6.js","/_next/static/chunks/0q62ahxjwy7ca.js"],"Mask"]
+8:I[92758,["/_next/static/chunks/3xr4asq3uzmj6.js","/_next/static/chunks/0q62ahxjwy7ca.js"],"MatrixFx"]
+9:I[39756,["/_next/static/chunks/2_313lbe_8f8z.js","/_next/static/chunks/2lnfizjpr2mc9.js"],"default"]
+a:I[37457,["/_next/static/chunks/2_313lbe_8f8z.js","/_next/static/chunks/2lnfizjpr2mc9.js"],"default"]
+:HL["/_next/static/chunks/2mb7-eo_l-9hk.css","style"]
+:HL["/_next/static/chunks/1x6qhcs9fr60l.css","style"]
+:HL["/_next/static/chunks/2b0f4mxksbtqo.css","style"]
+:HL["/_next/static/chunks/0qdpibdgh4h8s.css","style"]
+:HL["/_next/static/chunks/1pvi-y-x1k_n7.css","style"]
+3:T64b,
+          (function() {
+            try {
+              const root = document.documentElement;
+              const config = {"theme":"dark","brand":"violet","accent":"yellow","neutral":"gray","solid":"contrast","solid-style":"flat","border":"playful","surface":"filled","transition":"all","scaling":"100","viz-style":"gradient"};
+
+              // Apply config defaults FIRST (prevents FOUC)
+              Object.entries(config).forEach(([key, value]) => {
+                root.setAttribute('data-' + key, value);
+              });
+
+              const resolveTheme = (themeValue) => {
+                if (!themeValue || themeValue === 'system') {
+                  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                return themeValue;
+              };
+
+              // Priority:
+              // 1. localStorage
+              // 2. config.theme
+              const savedTheme = localStorage.getItem('data-theme');
+              const finalTheme = savedTheme ?? config.theme;
+
+              root.setAttribute('data-theme', resolveTheme(finalTheme));
+
+              // Apply overrides AFTER theme
+              Object.keys(config).forEach(key => {
+                const value = localStorage.getItem('data-' + key);
+                if (value) {
+                  root.setAttribute('data-' + key, value);
+                }
+              });
+
+            } catch (e) {
+              console.error('Failed to initialize theme:', e);
+              document.documentElement.setAttribute('data-theme', 'dark');
+            }
+          })();
+        0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2mb7-eo_l-9hk.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1x6qhcs9fr60l.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/2b0f4mxksbtqo.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/0qdpibdgh4h8s.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/1pvi-y-x1k_n7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3xr4asq3uzmj6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0q62ahxjwy7ca.js","async":true}]],["$","html",null,{"className":"display-flex position-relative min-width-0 fill-width geist_49da20d5-module__M4q3VG__variable geist_1600ccc0-module__ARVhUq__variable geist_18a6b32e-module__d-Urya__variable geist_mono_f8329d8f-module__Y3Zwwa__variable ","style":{},"suppressHydrationWarning":true,"lang":"zh-CN","children":[["$","$L2",null,{"id":"schema-webPage-/","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"url\":\"https://haoyue-portfolio.local/\",\"sameAs\":[],\"headline\":\"黄皓月｜创意内容作品集\",\"description\":\"广告创意、新媒体内容与 AIGC 视频创作作品集。\",\"image\":\"https://haoyue-portfolio.local/og?title=%E9%BB%84%E7%9A%93%E6%9C%88%EF%BD%9C%E5%88%9B%E6%84%8F%E5%86%85%E5%AE%B9%E4%BD%9C%E5%93%81%E9%9B%86\"}"}}],["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$3"}}]}],["$","$L4",null,{"children":["$","body",null,{"className":"display-flex position-relative p-0 m-0 page-background flex-column min-width-0 fill-width ","style":{},"children":[["$","div",null,{"className":"display-flex position-absolute top-0 left-0 flex-column align-center min-width-0 fill-width fill-height ","style":{"maxHeight":"100dvh","aspectRatio":"1"},"children":["$","$L5",null,{"maxWidth":"m","x":50,"y":0,"radius":50,"children":"$L6"}]}],"$L7"]}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"EMI5U9bEzLgK3BSqje0M_"}
+6:["$","$L8",null,{"size":1.5,"spacing":5,"fps":24,"colors":["brand-solid-strong"],"flicker":true}]
+7:["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]
